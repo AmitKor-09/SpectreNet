@@ -304,7 +304,7 @@ SpectreNet connects automatically. If it's not running, MSF features are silentl
 
 ```bash
 # Clone
-git clone https://github.com/BroJustLeaveMeAlone/SpectreNet.git
+git clone https://github.com/AmitKor-09/SpectreNet.git
 cd SpectreNet
 
 # Install core
